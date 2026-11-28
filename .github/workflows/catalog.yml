@@ -27,6 +27,14 @@ env:
   # strings lack the newest ones - the build would leave their
   # translations out as stale.
   GOPRIVATE: github.com/kosatka-cms/kosatka
+  # Without the proxy go fetches the engine with git: a shallow fetch,
+  # then --unshallow. The maintenance git starts in the background after
+  # a fetch rewrites the shallow file meanwhile, and the next fetch fails
+  # with "shallow file has changed since we read it" - no automatic
+  # maintenance for the git go runs.
+  GIT_CONFIG_COUNT: 1
+  GIT_CONFIG_KEY_0: maintenance.auto
+  GIT_CONFIG_VALUE_0: "false"
 
 jobs:
   check:
