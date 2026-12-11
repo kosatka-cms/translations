@@ -50,6 +50,7 @@
     "You may not rate content.": "No tiene permiso para valorar contenido.",
     "Your vote": "Su voto",
     "Your vote can't be changed.": "Su voto no se puede cambiar.",
-    "Your vote can't be taken back.": "Su voto no se puede retirar."
+    "Your vote can't be taken back.": "Su voto no se puede retirar.",
+    "votes, stars, likes": "votos, estrellas, me gusta, valoraciones"
   }
 }

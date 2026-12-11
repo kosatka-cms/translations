@@ -29,6 +29,7 @@
     "The actions on one object.": "Действия с одним объектом.",
     "View the action log": "Просмотр журнала действий",
     "What to record": "Что записывать",
-    "Who did what on the site: content deleted or unpublished, users blocked, roles' permissions and settings changed, sign-ins. Other modules add their own actions.": "Кто что сделал на сайте: удалил или снял с публикации материал, заблокировал пользователя, поменял права ролей и настройки, входил. Другие модули добавляют свои действия."
+    "Who did what on the site: content deleted or unpublished, users blocked, roles' permissions and settings changed, sign-ins. Other modules add their own actions.": "Кто что сделал на сайте: удалил или снял с публикации материал, заблокировал пользователя, поменял права ролей и настройки, входил. Другие модули добавляют свои действия.",
+    "audit, history, activity, who did what": "аудит, история, действия, кто что сделал"
   }
 }

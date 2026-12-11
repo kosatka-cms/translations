@@ -85,6 +85,7 @@
     "Webhooks: headers": "Webhooks: cabeceras",
     "Webhooks: signing secrets": "Webhooks: secretos de firma",
     "What receives it: a service, a site.": "Qué lo recibe: un servicio, un sitio.",
+    "events, callbacks, integrations, HTTP, notifications": "eventos, callbacks, integraciones, HTTP, notificaciones",
     "failing": "con fallos",
     "next: @date": "siguiente: @date",
     "turned off: failing": "desactivado: con fallos"

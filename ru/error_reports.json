@@ -37,6 +37,7 @@
     "[[site:name]] Error report #[report:id]": "[[site:name]] Сообщение об ошибке №[report:id]",
     "invalid page address": "некорректный адрес страницы",
     "the comment is too long": "комментарий слишком длинный",
-    "the selected text is too short or too long": "выделенный текст слишком короткий или длинный"
+    "the selected text is too short or too long": "выделенный текст слишком короткий или длинный",
+    "typos, mistakes, Ctrl+Shift+E": "опечатки, ошибки в тексте, Ctrl+Shift+E"
   }
 }

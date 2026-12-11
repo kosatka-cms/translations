@@ -34,6 +34,7 @@
     "Open feed": "Abrir feed",
     "Path": "Ruta",
     "Published content of the selected types, not in moderation, newest first. For each type choose where to take the text, cover and category from.": "Contenido publicado de los tipos seleccionados, que no esté en moderación, el más reciente primero. Para cada tipo, elija de dónde tomar el texto, la imagen de portada y la categoría.",
+    "RSS, Atom, syndication": "RSS, Atom, feed, sindicación",
     "Select at least one content type.": "Seleccione al menos un tipo de contenido.",
     "The feed could not be deleted.": "No se pudo eliminar el feed.",
     "The path may contain Latin letters, digits, \"-\", \"_\", \".\", \"/\", for example <code>feeds/dzen.xml</code>.": "La ruta puede contener letras latinas, dígitos y \"-\", \"_\", \".\", \"/\", por ejemplo <code>feeds/dzen.xml</code>.",
