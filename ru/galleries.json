@@ -123,6 +123,7 @@
     "You can select multiple files. Formats: @formats.": "Можно выбрать несколько файлов. Форматы: @formats.",
     "network error": "сетевая ошибка",
     "off": "выключены",
-    "on": "включены"
+    "on": "включены",
+    "photos, albums, images": "фото, фотографии, альбомы, изображения"
   }
 }

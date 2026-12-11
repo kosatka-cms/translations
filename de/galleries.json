@@ -118,6 +118,7 @@
     "You can select multiple files. Formats: @formats.": "Sie können mehrere Dateien auswählen. Formate: @formats.",
     "network error": "Netzwerkfehler",
     "off": "aus",
-    "on": "an"
+    "on": "an",
+    "photos, albums, images": "Fotos, Alben, Bilder"
   }
 }

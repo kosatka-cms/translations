@@ -55,6 +55,7 @@
     "Translations: @title": "Переводы: @title",
     "What lists in a language show of the content without a version in it.": "Что показывают списки на языке из материалов без версии на нём.",
     "empty - as in the default language": "пусто - как на основном языке",
+    "multilingual, content translation, language switcher": "многоязычность, перевод материалов, переключатель языка",
     "no prefix": "без префикса",
     "no: shown in @language": "нет: показывается на языке @language",
     "the original:": "оригинал:"

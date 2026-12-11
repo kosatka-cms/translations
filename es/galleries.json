@@ -118,6 +118,7 @@
     "You can select multiple files. Formats: @formats.": "Puede seleccionar varios archivos. Formatos: @formats.",
     "network error": "error de red",
     "off": "desactivado",
-    "on": "activado"
+    "on": "activado",
+    "photos, albums, images": "fotos, álbumes, imágenes"
   }
 }

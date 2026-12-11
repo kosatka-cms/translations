@@ -28,6 +28,7 @@
     "The actions on one object.": "Las acciones sobre un objeto.",
     "View the action log": "Ver el registro de acciones",
     "What to record": "Qué registrar",
-    "Who did what on the site: content deleted or unpublished, users blocked, roles' permissions and settings changed, sign-ins. Other modules add their own actions.": "Quién hizo qué en el sitio: contenido eliminado o no publicado, usuarios bloqueados, permisos y ajustes de roles modificados, inicios de sesión. Otros módulos añaden sus propias acciones."
+    "Who did what on the site: content deleted or unpublished, users blocked, roles' permissions and settings changed, sign-ins. Other modules add their own actions.": "Quién hizo qué en el sitio: contenido eliminado o no publicado, usuarios bloqueados, permisos y ajustes de roles modificados, inicios de sesión. Otros módulos añaden sus propias acciones.",
+    "audit, history, activity, who did what": "auditoría, historial, actividad, quién hizo qué"
   }
 }

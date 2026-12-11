@@ -36,6 +36,7 @@
     "[[site:name]] Error report #[report:id]": "[[site:name]] Fehlerbericht #[report:id]",
     "invalid page address": "ungültige Seitenadresse",
     "the comment is too long": "der Kommentar ist zu lang",
-    "the selected text is too short or too long": "der markierte Text ist zu kurz oder zu lang"
+    "the selected text is too short or too long": "der markierte Text ist zu kurz oder zu lang",
+    "typos, mistakes, Ctrl+Shift+E": "Tippfehler, Fehler, Ctrl+Shift+E"
   }
 }

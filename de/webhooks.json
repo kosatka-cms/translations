@@ -85,6 +85,7 @@
     "Webhooks: headers": "Webhooks: Header",
     "Webhooks: signing secrets": "Webhooks: Signaturgeheimnisse",
     "What receives it: a service, a site.": "Was ihn empfängt: ein Dienst, eine Website.",
+    "events, callbacks, integrations, HTTP, notifications": "Ereignisse, Callbacks, Integrationen, HTTP, Benachrichtigungen",
     "failing": "fehlerhaft",
     "next: @date": "nächste: @date",
     "turned off: failing": "ausgeschaltet: fehlerhaft"

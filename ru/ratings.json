@@ -52,6 +52,7 @@
     "You may not rate content.": "Вы не можете оценивать материалы.",
     "Your vote": "Ваша оценка",
     "Your vote can't be changed.": "Вашу оценку нельзя изменить.",
-    "Your vote can't be taken back.": "Вашу оценку нельзя отозвать."
+    "Your vote can't be taken back.": "Вашу оценку нельзя отозвать.",
+    "votes, stars, likes": "голоса, звёзды, лайки, оценки"
   }
 }

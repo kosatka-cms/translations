@@ -85,6 +85,7 @@
     "Webhooks: headers": "Вебхуки: заголовки",
     "Webhooks: signing secrets": "Вебхуки: секреты подписи",
     "What receives it: a service, a site.": "Что его принимает: сервис, сайт.",
+    "events, callbacks, integrations, HTTP, notifications": "события, колбэки, интеграции, HTTP, уведомления",
     "failing": "сбои",
     "next: @date": "следующая: @date",
     "turned off: failing": "выключен: сбои"

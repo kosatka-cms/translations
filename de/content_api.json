@@ -9,6 +9,7 @@
     "A token can read as your account, or as one whose role you have too: it never sees more than you.": "Ein Token kann als Ihr Konto lesen oder als ein Konto, dessen Rolle Sie auch haben: Es sieht nie mehr als Sie.",
     "A token works from 1 to @max days; empty - until revoked.": "Ein Token gilt 1 bis @max Tage; leer - bis zum Widerruf.",
     "API reference": "API-Referenz",
+    "API, REST, JSON, tokens, headless": "API, REST, JSON, Tokens, headless",
     "Administer the content API: its settings and tokens (a token reads the site as its account: the maker's own, or one whose role the maker has)": "Die Inhalts-API verwalten: ihre Einstellungen und Tokens (ein Token liest die Website als sein Konto: das des Erstellers oder eines, dessen Rolle der Ersteller hat)",
     "Anyone reads the API as a guest: the published content guests may view. Off - every request needs a token.": "Jeder liest die API als Gast: die veröffentlichten Inhalte, die Gäste sehen dürfen. Aus - jede Anfrage braucht ein Token.",
     "Choose an active account for the token.": "Wählen Sie ein aktives Konto für das Token.",

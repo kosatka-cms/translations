@@ -34,6 +34,7 @@
     "Open feed": "Открыть ленту",
     "Path": "Адрес",
     "Published content of the selected types, not in moderation, newest first. For each type choose where to take the text, cover and category from.": "Опубликованные материалы выбранных типов, не на модерации, свежие сначала. Для каждого типа выберите, откуда брать текст, обложку и рубрику.",
+    "RSS, Atom, syndication": "RSS, Atom, лента, фид",
     "Select at least one content type.": "Выберите хотя бы один тип материала.",
     "The feed could not be deleted.": "Не удалось удалить ленту.",
     "The path may contain Latin letters, digits, \"-\", \"_\", \".\", \"/\", for example <code>feeds/dzen.xml</code>.": "Адрес - латиница, цифры, \"-\", \"_\", \".\", \"/\", например <code>feeds/dzen.xml</code>.",
