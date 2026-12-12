@@ -1,0 +1,6 @@
+{
+  "strings": {
+    "Brings a WordPress site from its export file: authors, categories and tags, media, posts and pages with their comments; the old addresses redirect to the new ones. Run from the command line: app import wordpress.": "Переносит сайт на WordPress из его файла выгрузки: авторов, рубрики и метки, медиафайлы, записи и страницы с комментариями; со старых адресов ставятся переадресации на новые. Запускается из командной строки: app import wordpress.",
+    "WordPress import": "Импорт из WordPress"
+  }
+}
