@@ -368,6 +368,14 @@
       "@count día",
       "@count días"
     ],
+    "@count day in spam": [
+      "@count día en spam",
+      "@count días en spam"
+    ],
+    "@count day in the trash": [
+      "@count día en la papelera",
+      "@count días en la papelera"
+    ],
     "@count display": [
       "@count presentación",
       "@count presentaciones"
@@ -3453,6 +3461,7 @@
     "the character x as is": "el carácter x tal cual",
     "the content item's own title/description (in the edit form);": "el título/descripción propios del contenido (en el formulario de edición);",
     "the content type template;": "la plantilla del tipo de contenido;",
+    "the content's schedule": "la programación del contenido",
     "the current version, not published yet": "la versión actual, aún no publicada",
     "the default template;": "la plantilla predeterminada;",
     "the engine's templates": "las plantillas del motor",

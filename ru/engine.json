@@ -385,6 +385,16 @@
       "@count дня",
       "@count дней"
     ],
+    "@count day in spam": [
+      "@count день в спаме",
+      "@count дня в спаме",
+      "@count дней в спаме"
+    ],
+    "@count day in the trash": [
+      "@count день в корзине",
+      "@count дня в корзине",
+      "@count дней в корзине"
+    ],
     "@count display": [
       "@count display",
       "@count displays",
@@ -3554,6 +3564,7 @@
     "the character x as is": "символ x как есть",
     "the content item's own title/description (in the edit form);": "свои title/description у самого материала (в форме редактирования);",
     "the content type template;": "шаблон типа материала;",
+    "the content's schedule": "расписание материала",
     "the current version, not published yet": "текущая версия, ещё не опубликованная",
     "the default template;": "шаблон по умолчанию;",
     "the engine's templates": "шаблоны движка",

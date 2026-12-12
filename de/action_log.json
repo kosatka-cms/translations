@@ -3,6 +3,7 @@
     "action log": {
       "From": "Von",
       "Show": "Anzeigen",
+      "System": "System",
       "To": "Bis"
     }
   },
@@ -27,8 +28,10 @@
     "The actions of one user.": "Die Aktionen eines Benutzers.",
     "The actions on one object.": "Die Aktionen an einem Objekt.",
     "View the action log": "Das Aktionsprotokoll ansehen",
+    "What the site did itself, in its background jobs.": "Was die Website selbst in ihren Hintergrundaufgaben getan hat.",
     "What to record": "Was aufgezeichnet wird",
     "Who did what on the site: content deleted or unpublished, users blocked, roles' permissions and settings changed, sign-ins. Other modules add their own actions.": "Wer was auf der Website getan hat: gelöschte oder nicht veröffentlichte Inhalte, gesperrte Benutzer, geänderte Berechtigungen und Einstellungen von Rollen, Anmeldungen. Andere Module fügen eigene Aktionen hinzu.",
-    "audit, history, activity, who did what": "Audit, Verlauf, Aktivität, wer hat was getan"
+    "audit, history, activity, who did what": "Audit, Verlauf, Aktivität, wer hat was getan",
+    "background job": "Hintergrundaufgabe"
   }
 }
