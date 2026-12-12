@@ -368,6 +368,14 @@
       "@count Tag",
       "@count Tage"
     ],
+    "@count day in spam": [
+      "@count Tag im Spam",
+      "@count Tage im Spam"
+    ],
+    "@count day in the trash": [
+      "@count Tag im Papierkorb",
+      "@count Tage im Papierkorb"
+    ],
     "@count display": [
       "@count Anzeige",
       "@count Anzeigen"
@@ -3453,6 +3461,7 @@
     "the character x as is": "das Zeichen x unverändert",
     "the content item's own title/description (in the edit form);": "Titel/Beschreibung des Inhalts selbst (im Bearbeitungsformular);",
     "the content type template;": "die Vorlage des Inhaltstyps;",
+    "the content's schedule": "der Zeitplan des Inhalts",
     "the current version, not published yet": "die aktuelle Version, noch nicht veröffentlicht",
     "the default template;": "die Standardvorlage;",
     "the engine's templates": "die Vorlagen der Engine",
