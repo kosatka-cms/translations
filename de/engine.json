@@ -3517,7 +3517,9 @@
       "der Name eines Begriffs hat höchstens @count Zeichen"
     ],
     "a text": "ein Text",
+    "a value is needed": "ein Wert fehlt",
     "a vocabulary's pages are its terms'": "die Seiten eines Vokabulars sind die seiner Begriffe",
+    "a web page there, not the file": "dort ist eine Webseite, nicht die Datei",
     "a week": "eine Woche",
     "a whole number, not negative": "eine ganze Zahl, nicht negativ",
     "abbreviated day of the week": "abgekürzter Wochentag",
@@ -3846,7 +3848,7 @@
     "session.secret_key (SESSION_SECRET_KEY) isn't set: the site doesn't start without it. Set it in the environment or the config and start the server again - a random one: @key": "session.secret_key (SESSION_SECRET_KEY) ist nicht gesetzt: Ohne ihn startet die Website nicht. Setzen Sie ihn in der Umgebung oder der Konfiguration und starten Sie den Server neu - etwa diesen zufälligen: @key",
     "settings are a plugin block's": "settings gibt es nur bei einem Plugin-Block",
     "several items are titled \"@title\": write the address or the ID of one (@ids)": "mehrere Inhalte heißen \"@title\": Geben Sie die Adresse oder die ID des gemeinten an (@ids)",
-    "several terms are named \"@name\": write the address of one (@addresses)": "mehrere Begriffe heißen \"@name\": Geben Sie die Adresse des gemeinten an (@addresses)",
+    "several terms are named \"@name\": write which one (@terms)": "mehrere Begriffe heißen \"@name\": Geben Sie an, welcher gemeint ist (@terms)",
     "shared": "gemeinsam",
     "single value": "einzelner Wert",
     "site name": "Website-Name",

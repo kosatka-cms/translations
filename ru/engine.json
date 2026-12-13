@@ -3619,7 +3619,9 @@
       "название термина - не длиннее @count символов"
     ],
     "a text": "текст",
+    "a value is needed": "нужно заполнить",
     "a vocabulary's pages are its terms'": "страницы словаря - это страницы его терминов",
+    "a web page there, not the file": "там веб-страница, а не файл",
     "a week": "недели",
     "a whole number, not negative": "целое число, не отрицательное",
     "abbreviated day of the week": "день недели кратко",
@@ -3955,7 +3957,7 @@
     "session.secret_key (SESSION_SECRET_KEY) isn't set: the site doesn't start without it. Set it in the environment or the config and start the server again - a random one: @key": "session.secret_key (SESSION_SECRET_KEY) не задан: без него сайт не запустится. Задайте его в окружении или конфигурации и перезапустите сервер - например, такой случайный: @key",
     "settings are a plugin block's": "settings бывает только у блока модуля",
     "several items are titled \"@title\": write the address or the ID of one (@ids)": "материалов с заголовком \"@title\" несколько: укажите адрес или ID нужного (@ids)",
-    "several terms are named \"@name\": write the address of one (@addresses)": "терминов с названием \"@name\" несколько: укажите адрес нужного (@addresses)",
+    "several terms are named \"@name\": write which one (@terms)": "терминов с названием \"@name\" несколько: напишите, какой нужен (@terms)",
     "shared": "общий",
     "single value": "одно значение",
     "site name": "название сайта",
