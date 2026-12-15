@@ -26,6 +26,9 @@
     "Decimal separator": {
       ".": ","
     },
+    "Digits from which thousands are separated": {
+      "4": "4"
+    },
     "Items of an export": {
       "All": "Alle",
       "Published": "Veröffentlichte",
@@ -1041,6 +1044,7 @@
     "Buttons": "Schaltflächen",
     "By": "Von",
     "By the content type's pattern: @pattern": "Nach dem Muster des Inhaltstyps: @pattern",
+    "By the site language's rule: 12,500. Off for years and codes: 1958.": "Nach der Regel der Sprache der Website: 12.500. Aus für Jahreszahlen und Codes: 1958.",
     "By their names": "Nach ihren Namen",
     "CAPTCHA": "CAPTCHA",
     "CAPTCHA: secret key": "CAPTCHA: Geheimer Schlüssel",
@@ -2644,6 +2648,7 @@
     "Sends a test email to @email (the address in <a href=\":url\">your account</a>) with the settings in use now (save the changes first).": "Sendet eine Test-E-Mail an @email (die Adresse in <a href=\":url\">Ihrem Konto</a>) mit den aktuell verwendeten Einstellungen (speichern Sie zuerst die Änderungen).",
     "Sent": "Gesendet",
     "Sent to moderation": "An die Moderation gesendet",
+    "Separate thousands": "Tausender trennen",
     "Separated by spaces, e.g. youtube.com - its subdomains too. Empty - any address.": "Durch Leerzeichen getrennt, z. B. youtube.com - auch dessen Subdomains. Leer - jede Adresse.",
     "Separated by spaces, without a dot. Empty - the base list is used (pdf doc docx xls xlsx zip txt).": "Durch Leerzeichen getrennt, ohne Punkt. Leer - es wird die Basisliste verwendet (pdf doc docx xls xlsx zip txt).",
     "Separated by spaces, without a dot. Empty - the site-wide list of allowed types is used.": "Durch Leerzeichen getrennt, ohne Punkt. Leer - es wird die websiteweite Liste der zulässigen Typen verwendet.",

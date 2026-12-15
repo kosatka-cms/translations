@@ -26,6 +26,9 @@
     "Decimal separator": {
       ".": ","
     },
+    "Digits from which thousands are separated": {
+      "4": "5"
+    },
     "Items of an export": {
       "All": "Todos",
       "Published": "Publicados",
@@ -1041,6 +1044,7 @@
     "Buttons": "Botones",
     "By": "Por",
     "By the content type's pattern: @pattern": "Según el patrón del tipo de contenido: @pattern",
+    "By the site language's rule: 12,500. Off for years and codes: 1958.": "Según la regla del idioma del sitio: 12.500. Desactivado para años y códigos: 1958.",
     "By their names": "Por sus nombres",
     "CAPTCHA": "CAPTCHA",
     "CAPTCHA: secret key": "CAPTCHA: clave secreta",
@@ -2644,6 +2648,7 @@
     "Sends a test email to @email (the address in <a href=\":url\">your account</a>) with the settings in use now (save the changes first).": "Envía un correo de prueba a @email (la dirección de <a href=\":url\">su cuenta</a>) con la configuración en uso ahora (guarde primero los cambios).",
     "Sent": "Enviado",
     "Sent to moderation": "Enviado a moderación",
+    "Separate thousands": "Separar los miles",
     "Separated by spaces, e.g. youtube.com - its subdomains too. Empty - any address.": "Separadas por espacios, p. ej. youtube.com - también sus subdominios. Vacío - cualquier dirección.",
     "Separated by spaces, without a dot. Empty - the base list is used (pdf doc docx xls xlsx zip txt).": "Separadas por espacios, sin punto. Vacío - se usa la lista base (pdf doc docx xls xlsx zip txt).",
     "Separated by spaces, without a dot. Empty - the site-wide list of allowed types is used.": "Separadas por espacios, sin punto. Vacío - se usa la lista de tipos permitidos de todo el sitio.",

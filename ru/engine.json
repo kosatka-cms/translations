@@ -26,6 +26,9 @@
     "Decimal separator": {
       ".": ","
     },
+    "Digits from which thousands are separated": {
+      "4": "5"
+    },
     "Items of an export": {
       "All": "Все",
       "Published": "Опубликованные",
@@ -1114,6 +1117,7 @@
     "Buttons": "Кнопки",
     "By": "Кто",
     "By the content type's pattern: @pattern": "По шаблону типа материала: @pattern",
+    "By the site language's rule: 12,500. Off for years and codes: 1958.": "По правилу языка сайта: 12 500. Выключите для годов и кодов: 1958.",
     "By their names": "По названиям",
     "CAPTCHA": "Капча",
     "CAPTCHA: secret key": "Капча: секретный ключ",
@@ -2737,6 +2741,7 @@
     "Sends a test email to @email (the address in <a href=\":url\">your account</a>) with the settings in use now (save the changes first).": "Отправляет тестовое письмо на @email (адрес из <a href=\":url\">вашей учётной записи</a>) с действующими сейчас настройками (сначала сохраните изменения).",
     "Sent": "Отправлять",
     "Sent to moderation": "Отправлено на модерацию",
+    "Separate thousands": "Разделять тысячи",
     "Separated by spaces, e.g. youtube.com - its subdomains too. Empty - any address.": "Через пробел, например youtube.com - и его поддомены. Пусто - любой адрес.",
     "Separated by spaces, without a dot. Empty - the base list is used (pdf doc docx xls xlsx zip txt).": "Через пробел, без точки. Пусто - берётся базовый список (pdf doc docx xls xlsx zip txt).",
     "Separated by spaces, without a dot. Empty - the site-wide list of allowed types is used.": "Через пробел, без точки. Пусто - берётся сайтвайд-список допустимых типов.",
