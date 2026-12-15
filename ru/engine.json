@@ -277,6 +277,7 @@
     "(will appear in the \"Group\" select on the \"Display: detail page\" tab)": "(появится в селекте \"Группа\" на вкладке \"Отображение: на детальной\")",
     "+ Add a date": "+ Ещё дата",
     "+ Add a link": "+ Ещё ссылка",
+    "+ Add a location": "+ Ещё место",
     "+ Add:": "+ Добавить:",
     "+ Add: @set": "+ Добавить: @set",
     "+@count published in @days days": "+@count опубликовано за @days дн.",
@@ -619,6 +620,7 @@
     ],
     "@field, block @n: @error": "@field, блок @n: @error",
     "@field: \"@url\" is not a web address (it starts with http:// or https://).": "@field: \"@url\" - не адрес сайта (он начинается с http:// или https://).",
+    "@field: \"@value\" is not a latitude and a longitude, such as 59.9386, 30.3141.": "@field: \"@value\" - не широта и долгота, например 59.9386, 30.3141.",
     "@field: \"@value\" is not a phone number.": "@field: \"@value\" - не номер телефона.",
     "@field: \"@value\" is not an e-mail address.": "@field: \"@value\" - не адрес электронной почты.",
     "@field: @host is not among the sites allowed here (@hosts).": "@field: сайт @host не входит в разрешённые здесь (@hosts).",
@@ -630,7 +632,13 @@
       "@field: подпись - не больше @count символов."
     ],
     "@field: a whole number.": "@field: нужно целое число.",
+    "@field: address": "@field: адрес",
     "@field: alternative text": "@field: альтернативный текст",
+    "@field: an address is at most @count character.": [
+      "@field: адрес - не длиннее @count символа.",
+      "@field: адрес - не длиннее @count символов.",
+      "@field: адрес - не длиннее @count символов."
+    ],
     "@field: at most @count block.": [
       "@field: не больше @count блока.",
       "@field: не больше @count блоков.",
@@ -646,6 +654,11 @@
       "@field: не больше @count ссылок.",
       "@field: не больше @count ссылок."
     ],
+    "@field: at most @count location.": [
+      "@field: не больше @count места.",
+      "@field: не больше @count мест.",
+      "@field: не больше @count мест."
+    ],
     "@field: at most @count person.": [
       "@field: не больше @count человека.",
       "@field: не больше @count человек.",
@@ -653,6 +666,7 @@
     ],
     "@field: end": "@field: окончание",
     "@field: end time": "@field: время окончания",
+    "@field: enter the coordinates of \"@address\".": "@field: укажите координаты для \"@address\".",
     "@field: enter the end time.": "@field: укажите время окончания.",
     "@field: enter the end.": "@field: укажите окончание.",
     "@field: enter the start date.": "@field: укажите дату начала.",
@@ -660,7 +674,9 @@
     "@field: enter the time.": "@field: укажите время.",
     "@field: every link needs a title.": "@field: у каждой ссылки нужна подпись.",
     "@field: invalid format": "@field: недопустимый формат",
+    "@field: latitude": "@field: широта",
     "@field: link title": "@field: текст ссылки",
+    "@field: longitude": "@field: долгота",
     "@field: not less than @min.": "@field: не меньше @min.",
     "@field: not more than @max.": "@field: не больше @max.",
     "@field: the address is too long.": "@field: слишком длинный адрес.",
@@ -787,6 +803,7 @@
     "A visitor signed up and may sign in at once.": "Посетитель зарегистрировался и может сразу войти.",
     "A visitor signed up and must confirm their address.": "Посетитель зарегистрировался и должен подтвердить адрес почты.",
     "A visitor signed up; an administrator must approve the account.": "Посетитель зарегистрировался; учётную запись должен одобрить администратор.",
+    "A way to show from a module is used while the module is on; otherwise the field shows as addresses.": "Способ показа из модуля работает, пока модуль включён; иначе поле показывается адресами.",
     "A way to show from a module is used while the module is on; otherwise the field shows as links.": "Способ показа из модуля работает, пока модуль включён; иначе поле показывается ссылками.",
     "A web address": "Веб-адрес",
     "A wrong value: @option.": "Неверное значение: @option.",
@@ -848,6 +865,7 @@
     "Add vocabulary": "Добавить словарь",
     "Added": "Добавлен",
     "Address": "Адрес",
+    "Address (optional)": "Адрес (необязательно)",
     "Address changed": "Адрес изменён",
     "Address contains": "Адрес содержит",
     "Address of a published content item shown, with status 404, when a page is not found. Several addresses, one per line - a random one each time. At its own address the item also answers 404 and is left out of the sitemap. Empty - the default page.": "Адрес опубликованного материала, который показывается со статусом 404, когда страница не найдена. Несколько адресов, по одному на строку, - каждый раз случайный. По своему адресу материал тоже отвечает 404 и не попадает в sitemap. Пусто - стандартная страница.",
@@ -997,6 +1015,11 @@
       "Не больше @count ссылки.",
       "Не больше @count ссылок.",
       "Не больше @count ссылок."
+    ],
+    "At most @count location.": [
+      "Не больше @count места.",
+      "Не больше @count мест.",
+      "Не больше @count мест."
     ],
     "At most @count person.": [
       "Не больше @count человека.",
@@ -1320,6 +1343,7 @@
     "Continue": "Продолжить",
     "Cookie banner": "Баннер о cookie",
     "Cookies": "Cookie",
+    "Coordinates": "Координаты",
     "Copied": "Скопировано",
     "Copy": "Копировать",
     "Copy it now: it is shown only once.": "Скопируйте её сейчас: она показывается один раз.",
@@ -1938,6 +1962,7 @@
     "Imported": "Импорт завершён",
     "Importing…": "Идёт импорт…",
     "In article body": "В теле статьи",
+    "In degrees: 59.9386": "В градусах: 59.9386",
     "In lists": "В списках",
     "In moderation": "На модерации",
     "In use: take it out of the places above first.": "Используется: сначала уберите из мест выше.",
@@ -2160,6 +2185,7 @@
     "Most files": "Максимум файлов",
     "Most images": "Максимум изображений",
     "Most links": "Не больше ссылок",
+    "Most locations": "Не больше мест",
     "Most people": "Не больше людей",
     "Move down": "Ниже",
     "Move to the trash": "В корзину",
@@ -2557,6 +2583,7 @@
     "Remove the block": "Убрать блок",
     "Remove the date": "Убрать дату",
     "Remove the link": "Убрать ссылку",
+    "Remove the location": "Убрать место",
     "Remove the point": "Убрать точку",
     "Remove type from search": "Убрать тип из поиска",
     "Removed from moderation": "Снято с модерации",
@@ -3080,6 +3107,8 @@
     "The keys saved in the admin (mail, CAPTCHA, social sign-in) and the users' two-factor secrets are kept unsealed: a copy of the database gives them away. Set SECRETS_KEY to a long random string (<code>openssl rand -base64 32</code>) and restart the site: it seals them at start.": "Ключи, сохранённые в админке (почта, капча, вход через соцсети), и секреты двухфакторного входа пользователей хранятся незашифрованными: копия базы их выдаёт. Задайте SECRETS_KEY - длинную случайную строку (<code>openssl rand -base64 32</code>) - и перезапустите сайт: при запуске он их зашифрует.",
     "The last check failed (@error): this is what the one before found.": "Последняя проверка не удалась (@error): показан результат предыдущей.",
     "The last file: @name, @time.": "Последний файл: @name, @time.",
+    "The latitude and the longitude, as a map gives them.": "Широта и долгота, как их даёт карта.",
+    "The latitude and the longitude: 59.9386, 30.3141": "Широта и долгота: 59.9386, 30.3141",
     "The link could not be made.": "Не удалось создать ссылку.",
     "The link could not be revoked.": "Не удалось отозвать ссылку.",
     "The link is invalid or has expired.": "Ссылка недействительна или устарела.",

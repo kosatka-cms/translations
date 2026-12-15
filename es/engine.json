@@ -276,6 +276,7 @@
     "(will appear in the \"Group\" select on the \"Display: detail page\" tab)": "(aparecerá en la lista \"Grupo\" de la pestaña \"Presentación: página de detalle\")",
     "+ Add a date": "+ Añadir una fecha",
     "+ Add a link": "+ Añadir un enlace",
+    "+ Add a location": "+ Añadir un lugar",
     "+ Add:": "+ Añadir:",
     "+ Add: @set": "+ Añadir: @set",
     "+@count published in @days days": "+@count publicados en @days días",
@@ -564,6 +565,7 @@
     ],
     "@field, block @n: @error": "@field, bloque @n: @error",
     "@field: \"@url\" is not a web address (it starts with http:// or https://).": "@field: \"@url\" no es una dirección web (empieza por http:// o https://).",
+    "@field: \"@value\" is not a latitude and a longitude, such as 59.9386, 30.3141.": "@field: \"@value\" no es una latitud y una longitud, como 59.9386, 30.3141.",
     "@field: \"@value\" is not a phone number.": "@field: \"@value\" no es un número de teléfono.",
     "@field: \"@value\" is not an e-mail address.": "@field: \"@value\" no es una dirección de correo electrónico.",
     "@field: @host is not among the sites allowed here (@hosts).": "@field: @host no figura entre los sitios permitidos aquí (@hosts).",
@@ -574,7 +576,12 @@
       "@field: un título puede tener como máximo @count caracteres."
     ],
     "@field: a whole number.": "@field: un número entero.",
+    "@field: address": "@field: dirección",
     "@field: alternative text": "@field: texto alternativo",
+    "@field: an address is at most @count character.": [
+      "@field: una dirección tiene como máximo @count carácter.",
+      "@field: una dirección tiene como máximo @count caracteres."
+    ],
     "@field: at most @count block.": [
       "@field: como máximo @count bloque.",
       "@field: como máximo @count bloques."
@@ -587,12 +594,17 @@
       "@field: como máximo @count enlace.",
       "@field: como máximo @count enlaces."
     ],
+    "@field: at most @count location.": [
+      "@field: como máximo @count lugar.",
+      "@field: como máximo @count lugares."
+    ],
     "@field: at most @count person.": [
       "@field: como máximo @count persona.",
       "@field: como máximo @count personas."
     ],
     "@field: end": "@field: fin",
     "@field: end time": "@field: hora de fin",
+    "@field: enter the coordinates of \"@address\".": "@field: indique las coordenadas de \"@address\".",
     "@field: enter the end time.": "@field: introduzca la hora de finalización.",
     "@field: enter the end.": "@field: introduzca el final.",
     "@field: enter the start date.": "@field: introduzca la fecha de inicio.",
@@ -600,7 +612,9 @@
     "@field: enter the time.": "@field: introduzca la hora.",
     "@field: every link needs a title.": "@field: cada enlace necesita un título.",
     "@field: invalid format": "@field: formato no válido",
+    "@field: latitude": "@field: latitud",
     "@field: link title": "@field: texto del enlace",
+    "@field: longitude": "@field: longitud",
     "@field: not less than @min.": "@field: no menos de @min.",
     "@field: not more than @max.": "@field: no más de @max.",
     "@field: the address is too long.": "@field: la dirección es demasiado larga.",
@@ -726,6 +740,7 @@
     "A visitor signed up and may sign in at once.": "Un visitante se registró y puede iniciar sesión de inmediato.",
     "A visitor signed up and must confirm their address.": "Un visitante se registró y debe confirmar su dirección.",
     "A visitor signed up; an administrator must approve the account.": "Un visitante se registró; un administrador debe aprobar la cuenta.",
+    "A way to show from a module is used while the module is on; otherwise the field shows as addresses.": "Una forma de mostrar de un módulo se usa mientras el módulo está activado; de lo contrario, el campo se muestra como direcciones.",
     "A way to show from a module is used while the module is on; otherwise the field shows as links.": "Una forma de mostrar de un módulo se usa mientras el módulo está activado; de lo contrario, el campo se muestra como enlaces.",
     "A web address": "Una dirección web",
     "A wrong value: @option.": "Valor incorrecto: @option.",
@@ -787,6 +802,7 @@
     "Add vocabulary": "Añadir vocabulario",
     "Added": "Añadido",
     "Address": "Dirección",
+    "Address (optional)": "Dirección (opcional)",
     "Address changed": "Dirección cambiada",
     "Address contains": "La dirección contiene",
     "Address of a published content item shown, with status 404, when a page is not found. Several addresses, one per line - a random one each time. At its own address the item also answers 404 and is left out of the sitemap. Empty - the default page.": "Dirección de un contenido publicado que se muestra, con estado 404, cuando no se encuentra una página. Varias direcciones, una por línea - una al azar cada vez. En su propia dirección el contenido también responde con 404 y se excluye del mapa del sitio. Vacío - la página predeterminada.",
@@ -929,6 +945,10 @@
     "At most @count link.": [
       "Como máximo @count enlace.",
       "Como máximo @count enlaces."
+    ],
+    "At most @count location.": [
+      "Como máximo @count lugar.",
+      "Como máximo @count lugares."
     ],
     "At most @count person.": [
       "Como máximo @count persona.",
@@ -1236,6 +1256,7 @@
     "Continue": "Continuar",
     "Cookie banner": "Banner de cookies",
     "Cookies": "Cookies",
+    "Coordinates": "Coordenadas",
     "Copied": "Copiado",
     "Copy": "Copiar",
     "Copy it now: it is shown only once.": "Cópielo ahora: solo se muestra una vez.",
@@ -1853,6 +1874,7 @@
     "Imported": "Importado",
     "Importing…": "Importando…",
     "In article body": "En el cuerpo del artículo",
+    "In degrees: 59.9386": "En grados: 59.9386",
     "In lists": "En listas",
     "In moderation": "En moderación",
     "In use: take it out of the places above first.": "En uso: quítelo primero de los lugares indicados arriba.",
@@ -2073,6 +2095,7 @@
     "Most files": "Máximo de archivos",
     "Most images": "Máximo de imágenes",
     "Most links": "Máximo de enlaces",
+    "Most locations": "Máximo de lugares",
     "Most people": "Máximo de usuarios",
     "Move down": "Mover abajo",
     "Move to the trash": "Mover a la papelera",
@@ -2469,6 +2492,7 @@
     "Remove the block": "Quitar el bloque",
     "Remove the date": "Quitar la fecha",
     "Remove the link": "Quitar el enlace",
+    "Remove the location": "Quitar el lugar",
     "Remove the point": "Quitar el punto",
     "Remove type from search": "Quitar el tipo de la búsqueda",
     "Removed from moderation": "Quitado de moderación",
@@ -2986,6 +3010,8 @@
     "The keys saved in the admin (mail, CAPTCHA, social sign-in) and the users' two-factor secrets are kept unsealed: a copy of the database gives them away. Set SECRETS_KEY to a long random string (<code>openssl rand -base64 32</code>) and restart the site: it seals them at start.": "Las claves guardadas en la administración (correo, CAPTCHA, inicio de sesión social) y los secretos de dos pasos de los usuarios se guardan sin cifrar: una copia de la base de datos los revela. Establezca SECRETS_KEY con una cadena aleatoria larga (<code>openssl rand -base64 32</code>) y reinicie el sitio: los cifra al arrancar.",
     "The last check failed (@error): this is what the one before found.": "La última comprobación falló (@error): este es el resultado de la anterior.",
     "The last file: @name, @time.": "Último archivo: @name, @time.",
+    "The latitude and the longitude, as a map gives them.": "La latitud y la longitud, tal como las da un mapa.",
+    "The latitude and the longitude: 59.9386, 30.3141": "La latitud y la longitud: 59.9386, 30.3141",
     "The link could not be made.": "No se pudo crear el enlace.",
     "The link could not be revoked.": "No se pudo revocar el enlace.",
     "The link is invalid or has expired.": "El enlace no es válido o ha caducado.",
