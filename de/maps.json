@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "A button in the map's place until a click: the tile server learns nothing about a visitor who doesn't open the map.": "Bis zu einem Klick steht an der Stelle der Karte ein Button: Der Kachelserver erfährt nichts über Besucher, die die Karte nicht öffnen.",
+    "A location field shows as a map with the way \"Map\" (its content type's display tab); the block \"Map of a View\" shows what a View finds (the Blocks page). In the content form the point of a location is picked on a map.": "Ein Ortsfeld wird als Karte angezeigt, wenn die Anzeigeart \"Karte\" gewählt ist (Anzeige-Reiter des Inhaltstyps); der Block \"Karte einer Ansicht\" zeigt, was eine Ansicht findet (Seite \"Blöcke\"). Im Inhaltsformular wird der Punkt eines Orts auf einer Karte gewählt.",
+    "Click the map to put the point; drag a marker to move it.": "Auf die Karte klicken, um den Punkt zu setzen; eine Markierung lässt sich verschieben.",
+    "Closest zoom": "Größte Zoomstufe",
+    "Height, px": "Höhe, px",
+    "Label on a marker": "Beschriftung der Markierung",
+    "Loading": "Wird geladen",
+    "Location field": "Ortsfeld",
+    "Locations on a map: a location field shown as a map, its point picked on a map in the content form, what a View finds on a map (a block). The map's pictures come from a tile server - OpenStreetMap's unless set otherwise.": "Orte auf einer Karte: ein Ortsfeld als Karte, sein Punkt im Inhaltsformular auf einer Karte gewählt, was eine Ansicht findet, auf einer Karte (ein Block). Die Bilder der Karte kommen von einem Kachelserver - dem von OpenStreetMap, sofern kein anderer eingestellt ist.",
+    "Map": "Karte",
+    "Map of a View": "Karte einer Ansicht",
+    "Map pictures": "Kartenbilder",
+    "Maps": "Karten",
+    "None: a pin": "Keine: eine Stecknadel",
+    "Nothing found to show on the map.": "Nichts gefunden, was die Karte zeigen könnte.",
+    "Show the map": "Karte anzeigen",
+    "Shown in the map's corner, as the tile service asks: a line, links allowed. Empty with OpenStreetMap's server - its own.": "Wird in der Ecke der Karte gezeigt, wie es der Kacheldienst verlangt: eine Zeile, Links erlaubt. Leer beim Server von OpenStreetMap - dessen eigene.",
+    "The address of the map's pictures (tiles) with {z}, {x} and {y}; {s} - the server's subdomains, {r} - sharper tiles on sharp screens. Empty - OpenStreetMap's own server: free, with no guarantee, for sites of moderate traffic; a busy site needs a tile service of its own or a paid one (its key goes into the address).": "Die Adresse der Kartenbilder (Kacheln) mit {z}, {x} und {y}; {s} - die Subdomains des Servers, {r} - schärfere Kacheln auf scharfen Bildschirmen. Leer - der eigene Server von OpenStreetMap: kostenlos, ohne Garantie, für Websites mit mäßigem Verkehr; eine stark besuchte Website braucht einen eigenen Kacheldienst oder einen kostenpflichtigen (sein Schlüssel gehört in die Adresse).",
+    "The address of the tiles isn't a web address.": "Die Adresse der Kacheln ist keine Webadresse.",
+    "The address of the tiles needs {z}, {x} and {y}.": "Die Adresse der Kacheln braucht {z}, {x} und {y}.",
+    "The closest zoom the server has pictures for (OpenStreetMap's - 19).": "Die größte Zoomstufe, für die der Server Bilder hat (bei OpenStreetMap 19).",
+    "The map comes from @host.": "Die Karte kommt von @host.",
+    "The map could not be loaded.": "Die Karte konnte nicht geladen werden.",
+    "The map on a click": "Die Karte bei einem Klick",
+    "The map shows the first @count of @found found.": "Die Karte zeigt die ersten @count von @found gefundenen.",
+    "Tile server": "Kachelserver",
+    "Whose map it is": "Wessen Karte es ist",
+    "map, tiles, OpenStreetMap, location, coordinates": "Karte, Kacheln, OpenStreetMap, Ort, Koordinaten"
+  }
+}

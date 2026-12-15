@@ -228,6 +228,12 @@
       "Show": "Показать",
       "Will change": "Изменятся",
       "Will change: @count": "Изменятся: @count"
+    },
+    "Tag format": {
+      "Badges": "Бейджи",
+      "Links": "Ссылки",
+      "Links with the number of other items": "Ссылки с числом других материалов",
+      "Names": "Названия"
     }
   },
   "strings": {
@@ -497,6 +503,11 @@
       "@count месяц",
       "@count месяца",
       "@count месяцев"
+    ],
+    "@count more": [
+      "ещё @count",
+      "ещё @count",
+      "ещё @count"
     ],
     "@count pending": [
       "ожидает @count",

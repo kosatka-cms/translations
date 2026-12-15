@@ -228,6 +228,12 @@
       "Show": "Mostrar",
       "Will change": "Cambiarán",
       "Will change: @count": "Cambiarán: @count"
+    },
+    "Tag format": {
+      "Badges": "Insignias",
+      "Links": "Enlaces",
+      "Links with the number of other items": "Enlaces con el número de otros elementos",
+      "Names": "Nombres"
     }
   },
   "strings": {
@@ -465,6 +471,10 @@
     "@count month": [
       "@count mes",
       "@count meses"
+    ],
+    "@count more": [
+      "@count más",
+      "@count más"
     ],
     "@count pending": [
       "@count pendiente",

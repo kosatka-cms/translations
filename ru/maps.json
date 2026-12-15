@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "A button in the map's place until a click: the tile server learns nothing about a visitor who doesn't open the map.": "До нажатия на месте карты - кнопка: сервер карт ничего не узнаёт о посетителе, который карту не открыл.",
+    "A location field shows as a map with the way \"Map\" (its content type's display tab); the block \"Map of a View\" shows what a View finds (the Blocks page). In the content form the point of a location is picked on a map.": "Поле места показывается картой, если выбрать способ \"Карта\" (вкладка отображения типа материала); блок \"Карта представления\" показывает то, что находит представление (страница \"Блоки\"). В форме материала точку места выбирают на карте.",
+    "Click the map to put the point; drag a marker to move it.": "Нажмите на карту, чтобы поставить точку; метку можно перетащить.",
+    "Closest zoom": "Наибольший масштаб",
+    "Height, px": "Высота, px",
+    "Label on a marker": "Подпись на метке",
+    "Loading": "Загрузка",
+    "Location field": "Поле места",
+    "Locations on a map: a location field shown as a map, its point picked on a map in the content form, what a View finds on a map (a block). The map's pictures come from a tile server - OpenStreetMap's unless set otherwise.": "Места на карте: поле места показывается картой, его точка выбирается на карте в форме материала, найденное представлением - на карте (блок). Картинки карты берутся с сервера карт - с сервера OpenStreetMap, если не задан другой.",
+    "Map": "Карта",
+    "Map of a View": "Карта представления",
+    "Map pictures": "Картинки карты",
+    "Maps": "Карты",
+    "None: a pin": "Нет: просто метка",
+    "Nothing found to show on the map.": "Ничего не найдено - на карте пусто.",
+    "Show the map": "Показать карту",
+    "Shown in the map's corner, as the tile service asks: a line, links allowed. Empty with OpenStreetMap's server - its own.": "Показывается в углу карты, как требует сервис карт: одна строка, можно со ссылками. Пусто при сервере OpenStreetMap - его собственная.",
+    "The address of the map's pictures (tiles) with {z}, {x} and {y}; {s} - the server's subdomains, {r} - sharper tiles on sharp screens. Empty - OpenStreetMap's own server: free, with no guarantee, for sites of moderate traffic; a busy site needs a tile service of its own or a paid one (its key goes into the address).": "Адрес картинок карты (тайлов) с {z}, {x} и {y}; {s} - поддомены сервера, {r} - чёткие тайлы на чётких экранах. Пусто - собственный сервер OpenStreetMap: бесплатно, без гарантий, для сайтов с умеренной посещаемостью; нагруженному сайту нужен свой сервер тайлов или платный сервис (его ключ указывается в адресе).",
+    "The address of the tiles isn't a web address.": "Адрес тайлов - не веб-адрес.",
+    "The address of the tiles needs {z}, {x} and {y}.": "В адресе тайлов нужны {z}, {x} и {y}.",
+    "The closest zoom the server has pictures for (OpenStreetMap's - 19).": "Наибольший масштаб, для которого у сервера есть картинки (у OpenStreetMap - 19).",
+    "The map comes from @host.": "Карта загружается с @host.",
+    "The map could not be loaded.": "Карту не удалось загрузить.",
+    "The map on a click": "Карта - по нажатию",
+    "The map shows the first @count of @found found.": "На карте - первые @count из @found найденных.",
+    "Tile server": "Сервер карт",
+    "Whose map it is": "Чья карта",
+    "map, tiles, OpenStreetMap, location, coordinates": "карта, карты, тайлы, OpenStreetMap, место, координаты"
+  }
+}

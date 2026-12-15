@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "A button in the map's place until a click: the tile server learns nothing about a visitor who doesn't open the map.": "Hasta un clic, en el lugar del mapa hay un botón: el servidor de teselas no sabe nada de un visitante que no abre el mapa.",
+    "A location field shows as a map with the way \"Map\" (its content type's display tab); the block \"Map of a View\" shows what a View finds (the Blocks page). In the content form the point of a location is picked on a map.": "Un campo de lugar se muestra como mapa con la forma \"Mapa\" (pestaña de presentación del tipo de contenido); el bloque \"Mapa de una vista\" muestra lo que encuentra una vista (página \"Bloques\"). En el formulario de contenido el punto de un lugar se elige en un mapa.",
+    "Click the map to put the point; drag a marker to move it.": "Haga clic en el mapa para poner el punto; arrastre un marcador para moverlo.",
+    "Closest zoom": "Zoom máximo",
+    "Height, px": "Altura, px",
+    "Label on a marker": "Etiqueta del marcador",
+    "Loading": "Cargando",
+    "Location field": "Campo de lugar",
+    "Locations on a map: a location field shown as a map, its point picked on a map in the content form, what a View finds on a map (a block). The map's pictures come from a tile server - OpenStreetMap's unless set otherwise.": "Lugares en un mapa: un campo de lugar mostrado como mapa, su punto elegido en un mapa en el formulario de contenido, lo que encuentra una vista en un mapa (un bloque). Las imágenes del mapa vienen de un servidor de teselas: el de OpenStreetMap, salvo que se indique otro.",
+    "Map": "Mapa",
+    "Map of a View": "Mapa de una vista",
+    "Map pictures": "Imágenes del mapa",
+    "Maps": "Mapas",
+    "None: a pin": "Ninguna: un alfiler",
+    "Nothing found to show on the map.": "No se encontró nada que mostrar en el mapa.",
+    "Show the map": "Mostrar el mapa",
+    "Shown in the map's corner, as the tile service asks: a line, links allowed. Empty with OpenStreetMap's server - its own.": "Se muestra en la esquina del mapa, como pide el servicio de teselas: una línea, se permiten enlaces. Vacío con el servidor de OpenStreetMap: la suya propia.",
+    "The address of the map's pictures (tiles) with {z}, {x} and {y}; {s} - the server's subdomains, {r} - sharper tiles on sharp screens. Empty - OpenStreetMap's own server: free, with no guarantee, for sites of moderate traffic; a busy site needs a tile service of its own or a paid one (its key goes into the address).": "La dirección de las imágenes del mapa (teselas) con {z}, {x} e {y}; {s}: los subdominios del servidor, {r}: teselas más nítidas en pantallas nítidas. Vacío: el propio servidor de OpenStreetMap, gratuito, sin garantías, para sitios de tráfico moderado; un sitio con mucho tráfico necesita un servicio de teselas propio o de pago (su clave va en la dirección).",
+    "The address of the tiles isn't a web address.": "La dirección de las teselas no es una dirección web.",
+    "The address of the tiles needs {z}, {x} and {y}.": "La dirección de las teselas necesita {z}, {x} e {y}.",
+    "The closest zoom the server has pictures for (OpenStreetMap's - 19).": "El zoom máximo para el que el servidor tiene imágenes (el de OpenStreetMap: 19).",
+    "The map comes from @host.": "El mapa viene de @host.",
+    "The map could not be loaded.": "No se pudo cargar el mapa.",
+    "The map on a click": "El mapa al hacer clic",
+    "The map shows the first @count of @found found.": "El mapa muestra los primeros @count de @found encontrados.",
+    "Tile server": "Servidor de teselas",
+    "Whose map it is": "De quién es el mapa",
+    "map, tiles, OpenStreetMap, location, coordinates": "mapa, teselas, OpenStreetMap, lugar, coordenadas"
+  }
+}
