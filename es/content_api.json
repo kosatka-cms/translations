@@ -4,7 +4,7 @@
       "@count solicitud por minuto",
       "@count solicitudes por minuto"
     ],
-    "A field set: the items of blocks fields.": "Un conjunto de campos: los bloques de los campos de tipo \"Bloques\".",
+    "A field set: the components of components fields.": "Un conjunto de campos: los componentes de los campos de tipo \"Componentes\".",
     "A rate must be from @min to @max requests a minute.": "La frecuencia debe estar entre @min y @max solicitudes por minuto.",
     "A token can read as your account, or as one whose role you have too: it never sees more than you.": "Un token puede leer como su cuenta o como una cuya función usted también tiene: nunca ve más que usted.",
     "A token works from 1 to @max days; empty - until revoked.": "Un token funciona de 1 a @max días; vacío - hasta que se revoque.",
