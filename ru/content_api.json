@@ -5,7 +5,7 @@
       "@count запроса в минуту",
       "@count запросов в минуту"
     ],
-    "A field set: the items of blocks fields.": "Набор полей: блоки в полях типа \"Блоки\".",
+    "A field set: the components of components fields.": "Набор полей: компоненты в полях типа \"Компоненты\".",
     "A rate must be from @min to @max requests a minute.": "Частота - от @min до @max запросов в минуту.",
     "A token can read as your account, or as one whose role you have too: it never sees more than you.": "Токен может читать сайт как ваш аккаунт или как аккаунт, чья роль есть и у вас: он никогда не видит больше вас.",
     "A token works from 1 to @max days; empty - until revoked.": "Токен действует от 1 до @max дней; пусто - пока не отозван.",
