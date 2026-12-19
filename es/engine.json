@@ -2980,6 +2980,7 @@
     "The content title is always searched. All text fields include the ones added to the type later.": "El título del contenido siempre se busca. Todos los campos de texto incluyen los que se añadan al tipo más adelante.",
     "The content was not found.": "No se encontró el contenido.",
     "The content's breadcrumbs are this link and its parents, followed by the content title.": "Las migas de pan del contenido son este enlace y sus enlaces superiores, seguidos del título del contenido.",
+    "The content's table of contents": "El índice del contenido",
     "The core: its tables and settings": "El núcleo: sus tablas y ajustes",
     "The criteria offered to visitors are alternatives: the page shows a \"Sort by\" choice of them, and only the chosen one applies (by default the first of them), in the place of the first.": "Los criterios ofrecidos a los visitantes son alternativos: la página muestra una selección \"Ordenar por\" con ellos, y solo se aplica el elegido (por defecto el primero de ellos), en lugar del primero.",
     "The current password is incorrect": "La contraseña actual es incorrecta",
