@@ -3076,6 +3076,7 @@
     "The content title is always searched. All text fields include the ones added to the type later.": "Заголовок материала ищется всегда. Все текстовые поля - это и те, что появятся у типа позже.",
     "The content was not found.": "Материал не найден.",
     "The content's breadcrumbs are this link and its parents, followed by the content title.": "Крошки материала - цепочка этого пункта и его родителей, затем заголовок материала.",
+    "The content's table of contents": "Оглавление материала",
     "The core: its tables and settings": "Ядро: таблицы и настройки",
     "The criteria offered to visitors are alternatives: the page shows a \"Sort by\" choice of them, and only the chosen one applies (by default the first of them), in the place of the first.": "Предложенные посетителям критерии - варианты на выбор: страница показывает список \"Сортировка\", и действует только выбранный (по умолчанию - первый из них) на месте первого.",
     "The current password is incorrect": "Неверный текущий пароль",
